@@ -122,7 +122,7 @@ export default function LandingPage() {
       title="インサイトと最新情報"
       description="業界の最新視点をご確認ください。"
       blogs={[
-        { id: "b1", category: "フィンテック", title: "グローバル決済の未来", excerpt: "NEKOGETがいかに次世代の金融システムを形作っているか。", imageSrc: "http://img.b2bpic.net/free-photo/empty-business-card-with-modern-stationery-items_23-2148500521.jpg", authorName: "Admin", authorAvatar: "http://img.b2bpic.net/free-photo/happy-beautiful-female-uses-smart-phone-tablet-being-always-touch_273609-8167.jpg", date: "2024年10月" },
+        { id: "b1", category: "フィンテック", title: "グローバル決済の未来", excerpt: "NEKOGETがいかに次世代の金融システムを形作っているか。", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E7trCV7lmyFynV39CGWBorjlE7/uploaded-1779545633175-batdnd47.jpg", authorName: "Admin", authorAvatar: "http://img.b2bpic.net/free-photo/happy-beautiful-female-uses-smart-phone-tablet-being-always-touch_273609-8167.jpg", date: "2024年10月" },
         { id: "b2", category: "テクノロジー", title: "2025年のデジタル変革", excerpt: "シームレスな企業のデジタル移行に向けた戦略。", imageSrc: "http://img.b2bpic.net/free-photo/user-profile-icon-left-side_187299-44963.jpg", authorName: "Admin", authorAvatar: "http://img.b2bpic.net/free-vector/20-saint-patrick-line-icon-pack-like-patrick-gold-shamrock-fortune-horseshoe_1142-15557.jpg", date: "2024年9月" },
         { id: "b3", category: "グローバル", title: "新規市場への拡大", excerpt: "国際ビジネス拡大における課題の克服。", imageSrc: "http://img.b2bpic.net/free-photo/chinese-new-year-with-ox-concept_23-2148761136.jpg", authorName: "Admin", authorAvatar: "http://img.b2bpic.net/free-vector/20-arcade-line-icon-pack-like-play-games-games-competition-game_1142-24129.jpg", date: "2024年8月" },
       ]}
