@@ -68,7 +68,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="代表メッセージと理念"
       description="代表取締役の清水圭太 （Keita Shimizu）が率いる私たちは、招き猫のように、関わるすべての人や企業に幸運をもたらす象徴となることを目指しています。エンターテインメント、金融テクノロジー、国際的なビジネス成長へのコミットメントを通じて、より豊かで繋がりのあるグローバル社会の創造に貢献します。"
-      imageSrc="http://img.b2bpic.net/free-photo/ceo-profile-professional-shot.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E7trCV7lmyFynV39CGWBorjlE7/uploaded-1779547231922-z3puadnh.jpg"
       imagePosition="right"
       textboxLayout="split"
       bulletPoints={[
