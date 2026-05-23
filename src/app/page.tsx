@@ -151,7 +151,7 @@ export default function LandingPage() {
       tag="お問い合わせ"
       title="NEKOGETへのお問い合わせ"
       description="ビジネスに関するお問い合わせは forcejapan@gmail.com までご連絡ください。オフィス所在地：東京都渋谷区神宮前1-5-8 神宮前タワービルディング13F"
-      imageSrc="http://img.b2bpic.net/free-photo/interior-designer-working-out-office_52683-112924.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E7trCV7lmyFynV39CGWBorjlE7/uploaded-1779546905621-hstbs7e8.png"
       mediaAnimation="slide-up"
     />
   </div>
