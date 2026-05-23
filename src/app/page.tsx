@@ -11,7 +11,7 @@ import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
+import SplitAbout from '@/components/sections/about/SplitAbout';
 
 export default function LandingPage() {
   return (
@@ -64,11 +64,16 @@ export default function LandingPage() {
   </div>
 
   <div id="about" data-section="about">
-      <TextSplitAbout
+      <SplitAbout
       useInvertedBackground={false}
       title="代表メッセージと理念"
-      description={[
-        "代表取締役の清水圭太 （Keita Shimizu）が率いる私たちは、招き猫のように、関わるすべての人や企業に幸運をもたらす象徴となることを目指しています。",        "エンターテインメント、金融テクノロジー、国際的なビジネス成長へのコミットメントを通じて、より豊かで繋がりのあるグローバル社会の創造に貢献します。"
+      description="代表取締役の清水圭太 （Keita Shimizu）が率いる私たちは、招き猫のように、関わるすべての人や企業に幸運をもたらす象徴となることを目指しています。エンターテインメント、金融テクノロジー、国際的なビジネス成長へのコミットメントを通じて、より豊かで繋がりのあるグローバル社会の創造に貢献します。"
+      imageSrc="http://img.b2bpic.net/free-photo/ceo-profile-professional-shot.jpg"
+      imagePosition="right"
+      textboxLayout="split"
+      bulletPoints={[
+        { title: "グローバルな視点", description: "世界中の市場をつなぐ革新的なビジネスモデル。" },
+        { title: "卓越した信頼", description: "パートナーと顧客の成功を最優先する姿勢。" }
       ]}
     />
   </div>
@@ -97,7 +102,7 @@ export default function LandingPage() {
       metrics={[
         { id: "m1", value: "99%", title: "稼働率", description: "コアとなるフィンテック製品の信頼性の高いシステム可用性。", imageSrc: "http://img.b2bpic.net/free-photo/application-software-icons_1134-45.jpg" },
         { id: "m2", value: "24/7", title: "サポート", description: "パートナーのための常に稼働するグローバル運用サポート。", imageSrc: "http://img.b2bpic.net/free-photo/top-view-career-guidance-items-designers_23-2149443503.jpg" },
-        { id: "m3", value: "15+", title: "国々", description: "大陸を越えて広がる私たちのオペレーショナル・フットプリント。", imageSrc: "http://img.b2bpic.net/free-photo/3d-travel-icon-with-airplane_23-2151037407.jpg" },
+        { id: "m3", value: "15+", title: "国々", description: "大陸を越えて広がる私たちのオペ레이ショナル・フットプリント。", imageSrc: "http://img.b2bpic.net/free-photo/3d-travel-icon-with-airplane_23-2151037407.jpg" },
       ]}
       title="企業の社会的インパクト"
       description="測定可能な成長と信頼を提供します。"
