@@ -32,13 +32,13 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Home",          id: "hero"},
+          name: "ホーム",          id: "hero"},
         {
-          name: "About",          id: "about"},
+          name: "会社概要",          id: "about"},
         {
-          name: "Services",          id: "features"},
+          name: "サービス",          id: "features"},
         {
-          name: "Contact",          id: "contact"},
+          name: "お問い合わせ",          id: "contact"},
       ]}
       brandName="NEKOGET Inc."
     />
@@ -48,15 +48,15 @@ export default function LandingPage() {
       <HeroSplitKpi
       background={{
         variant: "sparkles-gradient"}}
-      title="Bringing prosperity to the world"
-      description="NEKOGET Inc. empowers global businesses through innovative fintech, entertainment, and digital solutions. Bridging gaps with trust and global perspective."
+      title="世界に繁栄をもたらす"
+      description="NEKOGET Inc.は、革新的なフィンテック、エンターテインメント、デジタルソリューションを通じて、グローバルビジネスを支援します。信頼と世界的な視点で未来を切り拓きます。"
       kpis={[
         {
-          value: "2005",          label: "Est. Year"},
+          value: "2005",          label: "設立年"},
         {
-          value: "100+",          label: "Projects"},
+          value: "100+",          label: "プロジェクト"},
         {
-          value: "Global",          label: "Reach"},
+          value: "グローバル",          label: "展開"},
       ]}
       enableKpiAnimation={true}
       imageSrc="http://img.b2bpic.net/free-photo/3d-modern-particle-background-with-flowing-cyber-dots_1048-12265.jpg"
@@ -75,15 +75,15 @@ export default function LandingPage() {
       ]}
       marqueeItems={[
         {
-          type: "text",          text: "Global Innovation"},
+          type: "text",          text: "グローバルイノベーション"},
         {
-          type: "text",          text: "Fintech Excellence"},
+          type: "text",          text: "フィンテックの卓越性"},
         {
-          type: "text",          text: "Digital Transformation"},
+          type: "text",          text: "デジタル変革"},
         {
-          type: "text",          text: "Enterprise Growth"},
+          type: "text",          text: "企業の成長"},
         {
-          type: "text",          text: "Future Ready"},
+          type: "text",          text: "未来への備え"},
       ]}
     />
   </div>
@@ -91,9 +91,9 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TextSplitAbout
       useInvertedBackground={false}
-      title="Our Vision & Mission"
+      title="ビジョンとミッション"
       description={[
-        "We aim to be a symbol of good fortune for all companies and individuals we engage with, much like the iconic Beckoning Cat.",        "Through our commitment to entertainment, financial technology, and international business growth, we strive to create a more prosperous and connected global society."]}
+        "私たちは、招き猫のように、関わるすべての人や企業に幸運をもたらす象徴となることを目指しています。",        "エンターテインメント、金融テクノロジー、国際的なビジネス成長へのコミットメントを通じて、より豊かで繋がりのあるグローバル社会の創造に貢献します。"]}
     />
   </div>
 
@@ -105,14 +105,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Fintech Services",          description: "Cutting-edge financial platforms and systems to power modern transactions.",          imageSrc: "http://img.b2bpic.net/free-vector/technology-logo-collection_23-2148147416.jpg"},
+          title: "フィンテックサービス",          description: "現代の取引を加速させる最先端の金融プラットフォームとシステム。",          imageSrc: "http://img.b2bpic.net/free-vector/technology-logo-collection_23-2148147416.jpg"},
         {
-          title: "Payment Systems",          description: "Secure, seamless global payment infrastructure for diverse digital markets.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-security-concept-digital-art_23-2151637777.jpg"},
+          title: "決済システム",          description: "多様なデジタル市場に対応する、安全でシームレスなグローバル決済インフラ。",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-security-concept-digital-art_23-2151637777.jpg"},
         {
-          title: "Entertainment & Games",          description: "Engaging, high-quality digital entertainment and gaming experiences for a global audience.",          imageSrc: "http://img.b2bpic.net/free-photo/red-blue-3d-glasses-reflective-background_23-2148188144.jpg"},
+          title: "エンターテインメント＆ゲーム",          description: "世界中の人々に向けた、魅力的で高品質なデジタルエンターテインメントとゲーム体験。",          imageSrc: "http://img.b2bpic.net/free-photo/red-blue-3d-glasses-reflective-background_23-2148188144.jpg"},
       ]}
-      title="Comprehensive Business Solutions"
-      description="Driving innovation across multiple digital and financial landscapes."
+      title="包括的なビジネスソリューション"
+      description="デジタルおよび金融領域全体でイノベーションを推進します。"
     />
   </div>
 
@@ -123,14 +123,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "m1",          value: "99%",          title: "Uptime",          description: "Reliable system availability for our core fintech products.",          imageSrc: "http://img.b2bpic.net/free-photo/application-software-icons_1134-45.jpg"},
+          id: "m1",          value: "99%",          title: "稼働率",          description: "コアとなるフィンテック製品の信頼性の高いシステム可用性。",          imageSrc: "http://img.b2bpic.net/free-photo/application-software-icons_1134-45.jpg"},
         {
-          id: "m2",          value: "24/7",          title: "Support",          description: "Always-on global operational support for our partners.",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-career-guidance-items-designers_23-2149443503.jpg"},
+          id: "m2",          value: "24/7",          title: "サポート",          description: "パートナーのための常に稼働するグローバル運用サポート。",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-career-guidance-items-designers_23-2149443503.jpg"},
         {
-          id: "m3",          value: "15+",          title: "Countries",          description: "Expanding our operational footprint across continents.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-travel-icon-with-airplane_23-2151037407.jpg"},
+          id: "m3",          value: "15+",          title: "国々",          description: "大陸を越えて広がる私たちのオペレーショナル・フットプリント。",          imageSrc: "http://img.b2bpic.net/free-photo/3d-travel-icon-with-airplane_23-2151037407.jpg"},
       ]}
-      title="Corporate Impact"
-      description="Delivering measurable growth and reliability."
+      title="企業の社会的インパクト"
+      description="測定可能な成長と信頼を提供します。"
     />
   </div>
 
@@ -140,8 +140,8 @@ export default function LandingPage() {
       useInvertedBackground={true}
       names={[
         "Fintech Global",        "Tech Innovators",        "Global Commerce",        "Gaming Media",        "Payment Solutions",        "Corporate Fortune",        "App Dynamics"]}
-      title="Our Global Ecosystem"
-      description="Collaborating with industry leaders worldwide."
+      title="グローバル・エコシステム"
+      description="世界中の業界リーダーと協力しています。"
     />
   </div>
 
@@ -150,15 +150,15 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
-      title="Insights & News"
-      description="Stay updated with our latest industry perspectives."
+      title="インサイトと最新情報"
+      description="業界の最新視点をご確認ください。"
       blogs={[
         {
-          id: "b1",          category: "Fintech",          title: "The Future of Global Payments",          excerpt: "How NEKOGET is shaping the next generation of financial systems.",          imageSrc: "http://img.b2bpic.net/free-photo/empty-business-card-with-modern-stationery-items_23-2148500521.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-photo/happy-beautiful-female-uses-smart-phone-tablet-being-always-touch_273609-8167.jpg",          date: "Oct 2024"},
+          id: "b1",          category: "フィンテック",          title: "グローバル決済の未来",          excerpt: "NEKOGETがいかに次世代の金融システムを形作っているか。",          imageSrc: "http://img.b2bpic.net/free-photo/empty-business-card-with-modern-stationery-items_23-2148500521.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-photo/happy-beautiful-female-uses-smart-phone-tablet-being-always-touch_273609-8167.jpg",          date: "2024年10月"},
         {
-          id: "b2",          category: "Tech",          title: "Digital Transformation in 2025",          excerpt: "Strategies for seamless corporate digital transitions.",          imageSrc: "http://img.b2bpic.net/free-photo/user-profile-icon-left-side_187299-44963.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-vector/20-saint-patrick-line-icon-pack-like-patrick-gold-shamrock-fortune-horseshoe_1142-15557.jpg",          date: "Sept 2024"},
+          id: "b2",          category: "テクノロジー",          title: "2025年のデジタル変革",          excerpt: "シームレスな企業のデジタル移行に向けた戦略。",          imageSrc: "http://img.b2bpic.net/free-photo/user-profile-icon-left-side_187299-44963.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-vector/20-saint-patrick-line-icon-pack-like-patrick-gold-shamrock-fortune-horseshoe_1142-15557.jpg",          date: "2024年9月"},
         {
-          id: "b3",          category: "Global",          title: "Expanding into New Markets",          excerpt: "Overcoming challenges in international business expansion.",          imageSrc: "http://img.b2bpic.net/free-photo/chinese-new-year-with-ox-concept_23-2148761136.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-vector/20-arcade-line-icon-pack-like-play-games-games-competition-game_1142-24129.jpg",          date: "Aug 2024"},
+          id: "b3",          category: "グローバル",          title: "新規市場への拡大",          excerpt: "国際ビジネス拡大における課題の克服。",          imageSrc: "http://img.b2bpic.net/free-photo/chinese-new-year-with-ox-concept_23-2148761136.jpg",          authorName: "Admin",          authorAvatar: "http://img.b2bpic.net/free-vector/20-arcade-line-icon-pack-like-play-games-games-competition-game_1142-24129.jpg",          date: "2024年8月"},
       ]}
     />
   </div>
@@ -169,14 +169,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "f1",          title: "What industries do you serve?",          content: "We primarily focus on fintech, entertainment, and cross-border business solutions."},
+          id: "f1",          title: "どのような業種に対応していますか？",          content: "主にフィンテック、エンターテインメント、越境ビジネスソリューションに注力しています。"},
         {
-          id: "f2",          title: "Can you handle international expansion?",          content: "Yes, our core expertise lies in global business expansion and market integration."},
+          id: "f2",          title: "国際展開のサポートは可能ですか？",          content: "はい、私たちの専門分野はグローバルなビジネス拡大と市場統合です。"},
         {
-          id: "f3",          title: "How do I contact the team?",          content: "Please visit our contact section for direct inquiries to our office."},
+          id: "f3",          title: "チームへの連絡方法は？",          content: "オフィスへの直接のお問い合わせについては、お問い合わせセクションをご覧ください。"},
       ]}
-      title="Frequently Asked Questions"
-      description="Get answers to common inquiries about our business."
+      title="よくある質問"
+      description="ビジネスに関する一般的な疑問にお答えします。"
       faqsAnimation="blur-reveal"
     />
   </div>
@@ -186,9 +186,9 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "gradient-bars"}}
-      tag="Contact Us"
-      title="Get in touch with NEKOGET"
-      description="Interested in collaborating or have a business inquiry? Our team is ready to assist you."
+      tag="お問い合わせ"
+      title="NEKOGETへのお問い合わせ"
+      description="コラボレーションをご希望の方、またはビジネスに関するお問い合わせがございましたら、お気軽にご連絡ください。"
       imageSrc="http://img.b2bpic.net/free-photo/interior-designer-working-out-office_52683-112924.jpg"
       mediaAnimation="slide-up"
     />
