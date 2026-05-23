@@ -200,27 +200,27 @@ export default function LandingPage() {
       logoText="NEKOGET Inc."
       columns={[
         {
-          title: "Corporate",          items: [
+          title: "企業情報",          items: [
             {
-              label: "About Us",              href: "#about"},
+              label: "会社概要",              href: "#about"},
             {
-              label: "Insights",              href: "#blog"},
+              label: "ニュース",              href: "#blog"},
           ],
         },
         {
-          title: "Business",          items: [
+          title: "事業内容",          items: [
             {
-              label: "Fintech",              href: "#features"},
+              label: "フィンテック",              href: "#features"},
             {
-              label: "Contact",              href: "#contact"},
+              label: "お問い合わせ",              href: "#contact"},
           ],
         },
         {
-          title: "Legal",          items: [
+          title: "法的情報",          items: [
             {
-              label: "Privacy Policy",              href: "#"},
+              label: "プライバシーポリシー",              href: "#"},
             {
-              label: "Terms of Service",              href: "#"},
+              label: "利用規約",              href: "#"},
           ],
         },
       ]}
